@@ -7,7 +7,7 @@
 
 ## Help/Feedback/BUGs
 
-* Questions about usage, suggestions, generic feedback: [Google Group](http://groups.google.com/group/scikit-rf)
+* Questions about usage, suggestions, feedback: [Google Group](http://groups.google.com/group/scikit-rf)
 
 * Find a problem: Post an [issue](https://github.com/scikit-rf/scikit-rf/issues)
 

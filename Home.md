@@ -1,6 +1,24 @@
 ## Description
  `scikit-rf` is an Object Oriented approach to RF/Microwave engineering implemented in the Python programming language. See the [introduction](http://packages.python.org/scikit-rf/tutorials/introduction.html) for a quick look at some of the features of `scikit-rf`. 
 
+## Install 
+
+
+### PyPI
+You can download the latest distribution from PyPI here: http://pypi.python.org/pypi/scikit-rf
+
+### Easy Install
+Install the Easy Install tools. Afterwards you can install scikit-rf from the terminal by executing:
+
+`sudo easy_install scikit-rf`
+
+### Source
+The development version of `scikir-rf` may be installed using:
+
+    $ git clone git@github.com:scikit-rf/scikit-rf.git
+    $ cd scikit-rf
+    $ python setup.py install
+
 ## Documentation
 * [Online Documentation](http://packages.python.org/scikit-rf/)
 

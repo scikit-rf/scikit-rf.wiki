@@ -1,4 +1,3 @@
-
 ## Description
  `scikit-rf` is an Object Oriented approach to RF/Microwave engineering implemented in the Python programming language. See the [introduction](http://packages.python.org/scikit-rf/tutorials/introduction.html) for a quick look at some of the features of `scikit-rf`. 
 
@@ -11,11 +10,13 @@
 
 * Find a problem: Post an [issue](https://github.com/scikit-rf/scikit-rf/issues)
 
-* Still need help: contact me directly at: **arsenovic at virginia.edu**
+* Still need help: contact me at **arsenovic at virginia.edu**
 
 ## Contribute
 
-* Contact me, or just submit a pull request! 
+* See the [Developing](http://packages.python.org/scikit-rf/tutorials/develop.html) page, or 
+* Contact me at **arsenovic at virginia.edu**, or 
+* Submit a pull request! 
 
 
 ## Features

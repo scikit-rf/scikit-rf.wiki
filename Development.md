@@ -4,21 +4,21 @@ NOTE: if the instructions on this page are too complicated for you, but you stil
 
 **skrf** uses the Fork + Pull collaborative development model. If this new to you, see github’s articles on  [forking](https://help.github.com/articles/fork-a-repo) and [pull requests](http://help.github.com/send-pull-requests/). 
 
-Basically, you will fork the scikit-rf repo, work on the `develop` branch, and then send a pull request for your additions to be merged into the main scikit-rf repository. At the time of a release, the `develop` branch is merged into the `master` branch, built, and submitted to PyPI. 
+Basically, you will fork the scikit-rf repo, and then send a pull request for your additions to be merged into the main scikit-rf repository. A
 
 The basic work flow is,
 
 ```
 # create your own fork of scikit-rf, say ME/scikit-rf
 # clone your new fork locally using either:
-git clone ME@github.com:ME/scikit-rf.git -b develop
+git clone ME@github.com:ME/scikit-rf.git 
 # if you have ssh keys setup, or 
-git clone https://github.com/scikit-rf/scikit-rf.git -b develop
+git clone https://github.com/scikit-rf/scikit-rf.git 
 # if not. then
 # ... make awesome changes...
 git commit -a 
 # commit changes locally
-git push origin develop 
+git push origin 
 # push changes to your repo
 
 # create a pull request on github.com 

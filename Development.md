@@ -4,7 +4,7 @@ NOTE: if the instructions on this page are too complicated for you, but you stil
 
 **skrf** uses the Fork + Pull collaborative development model. If this new to you, see github’s articles on  [forking](https://help.github.com/articles/fork-a-repo) and [pull requests](http://help.github.com/send-pull-requests/). 
 
-Basically, you will fork the scikit-rf repo, and then send a pull request for your additions to be merged into the main scikit-rf repository. A
+Basically, you will fork the scikit-rf repo, and then send a pull request for your additions to be merged into the main scikit-rf repository.
 
 The basic work flow is,
 
@@ -44,7 +44,6 @@ Tests can be run most easily with [nosetest](http://nose.readthedocs.org/en/late
 cd scikit-rf/skrf.
 nosetests
 ```
-
 Or, to run test a single module or single test, 
 ```bash
 cd scikit-rf/skrf

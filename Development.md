@@ -1,4 +1,4 @@
-NOTE: if the instructions on this page are too complicated for you, but you still would like to contribute,  email me (arsenovic at virginia.edu ).
+NOTE: if the instructions on this page are too complicated for you, but you still would like to contribute,  email me (alexanderarsenovic at gmail.com ).
 
 ## Contributing Code
 

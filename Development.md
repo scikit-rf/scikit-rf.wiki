@@ -66,17 +66,4 @@ cd doc/sphinx
 make html
 ```
 
-The built docs then reside in `doc/sphinx/build/html`. These are served on github, through the use of gh-pages. The built docs are stored in another repository, https://github.com/scikit-rf/doc. The workflow for building docs is,
-
-```bash
-# clone scikit-rf (see above)
-cd scikit-rf/doc/sphinx
-make html 
-cd ../../..
-git clone https://github.com/scikit-rf/doc -b gh-pages
-cp scikit-rf/doc/sphinx/html/* doc/
-git commit 
-git push origin gh-pages
-```
-
-Ideally, the doc-building/committing/uploading would be automated such as is done in scikits-learn, but i have not gotten around to it. 
+The built docs then reside in `doc/sphinx/build/html`. The docs are automatically built and served by readthedocs when a Pull Request is accepted. 

@@ -12,26 +12,32 @@ The basic work flow is,
 # create your own fork of scikit-rf, say ME/scikit-rf
 # clone your new fork locally using either:
 git clone ME@github.com:ME/scikit-rf.git 
-# if you have ssh keys setup, or 
+
+# if you have ssh keys setup, or if not. then
 git clone https://github.com/scikit-rf/scikit-rf.git 
-# if not. then
-# ... make awesome changes...
-git commit -a 
+
+# ... make your changes...
+
 # commit changes locally
-git push origin 
+git commit -a 
+
 # push changes to your repo
+git push origin 
 
 # create a pull request on github.com 
 ```
 
 To keep your local version in-sync with the scikit-rf repository,  add a `remote` branch, call it `upstream`. From this branch you can `fetch`  and `merge` the main repo's changes into your local repo.
 
-```bash
+```
 git remote add upstream https://github.com/scikit-rf/scikit-rf.git
+
+# Fetch any new changes from the original repo
 git fetch upstream
-# Fetches any new changes from the original repo
-git merge upstream/master
+
 # Merges any changes fetched into your working files
+git merge upstream/master
+
 ```
 
 

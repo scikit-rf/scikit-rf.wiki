@@ -56,13 +56,13 @@ nosetests tests/test_network.py
 ```
 
 ## Documentation
-# Examples 
+### Examples 
 Usage examples of skrf are welcomed, especially when adding new features. Currently, we are using ipython notebooks to write the examples, which  live in `scikit-rf/docs/source/examples/`. The requirements to build the docs are kept in `scikit-rf/requirements/rtd.pip`. At a minimium you will need to install [nbstripout](
 https://pypi.python.org/pypi/nbstripout) so that the output is not tracked in git (or the repo would grow infinitely). And to build the docs we use a sphinx extension called 
 [http://nbsphinx.readthedocs.io/](nbsphinx), (we actually use a fork of this as listed in the `rtd.pip` requirements. 
 
 
-# Reference (API)
+### Reference (API)
 The reference documentation for the functions, classes, and submodules are documented in docstrings following the conventions put forth by [Numpy/Scipy](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt). The documentation as a whole is generated using sphinx, and  written using reStructed Text. 
 
 The documentation source can be found in `docs/sphinx/source/`. These are built by 

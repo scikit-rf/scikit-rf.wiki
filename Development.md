@@ -63,8 +63,8 @@ nosetests tests/test_network.py
 
 ## Documentation
 ### Examples 
-Usage examples of skrf are welcomed, especially when adding new features. Currently, we are using jupyter notebooks to write the examples, which  live in `scikit-rf/docs/source/examples/`. The requirements to build the docs are kept in `scikit-rf/readthedocs-environment.yml`. At a minimum you will need to install [nbstripout](
-https://pypi.python.org/pypi/nbstripout) so that the output is not tracked in git (or the repo would grow infinitely). And to build the docs we use a sphinx extension called 
+Usage examples of skrf are welcomed, especially when adding new features. Currently, we are using jupyter notebooks to write the examples, which  live in `scikit-rf/docs/source/examples/`. The requirements to build the docs are kept in `scikit-rf/readthedocs-environment.yml`. At a minimum you will need to clear the notebook outputs using the "Clear All Output" command in the notebook (or install [nbstripout](
+https://pypi.python.org/pypi/nbstripout)) so that the output is not tracked in git (or the repo would grow infinitely). And to build the docs we use a sphinx extension called 
 [http://nbsphinx.readthedocs.io/](nbsphinx)
 
 

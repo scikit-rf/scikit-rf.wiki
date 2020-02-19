@@ -69,13 +69,17 @@ https://pypi.python.org/pypi/nbstripout)) so that the output is not tracked in g
 
 
 ### Reference (API)
+The documentation source can be found in `doc/source/`. 
+
 The reference documentation for the functions, classes, and submodules are documented in docstrings following the conventions put forth by [Numpy/Scipy](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt). The documentation as a whole is generated using sphinx, and  written using reStructed Text. 
 
-The documentation source can be found in `docs/sphinx/source/`. These are built by 
+The tutorials and examples are made from Jupyter notebooks, located in the directory `doc/source/tutorials` and `doc/source/examples`. Before committing a notebook file, pay attention to remove the content of all output cells (from jupyter notebook menu: `Cells>All Ouputs>Clear`).
+
+Documentation is built by 
 
 ```bash
-cd doc/sphinx
+cd doc
 make html
 ```
 
-The built docs then reside in `doc/sphinx/build/html`. The docs are automatically built and served by readthedocs when a Pull Request is accepted. 
+The built docs then reside in `doc/build/html`. The docs are automatically built and served by readthedocs when a Pull Request is accepted. 

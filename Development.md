@@ -1,15 +1,20 @@
-NOTE: if the instructions on this page are too complicated for you, but you still would like to contribute,  email me (alexanderarsenovic at gmail.com ).
+NOTE: if the instructions on this page are too complicated for you, but you still would like to contribute,  email us on the [scikit-rf mailing list](https://groups.google.com/forum/#!forum/scikit-rf) or join us in the [scikit-rf Slack channel](https://join.slack.com/t/scikit-rf/shared_invite/zt-d82b62wg-0bdSJjZVhHBKf6687V80Jg).
 
 ## Contributing Code
 
 **skrf** uses the Fork + Pull collaborative development model. If this new to you, see github’s articles on  [forking](https://help.github.com/articles/fork-a-repo) and [pull requests](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests). 
 
-Basically, you will fork the scikit-rf repo, and then send a pull request for your additions to be merged into the main scikit-rf repository.
+Basically, you will:
+ 1. [fork](https://help.github.com/articles/fork-a-repo) the scikit-rf repo, 
+ 2. make your modification. 
+    Tips: When making your modification locally, you may need to work into a dedicated development environment in order to not interfere with the scikit-rf package that you have [already installed](https://scikit-rf.readthedocs.io/en/latest/tutorials/Installation.html). You can use for example [anaconda environment]. (https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).  
+ 3. then send a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) for your additions to be merged into the main scikit-rf repository.
 
-The basic work flow is,
+The basic git command line workflow is:
 
 ```
-# create your own fork of scikit-rf, say ME/scikit-rf
+# create your own fork of scikit-rf in the github interface, say ME/scikit-rf
+
 # clone your new fork locally using either:
 git clone ME@github.com:ME/scikit-rf.git 
 
@@ -27,7 +32,7 @@ git push origin
 # create a pull request on github.com 
 ```
 
-To keep your local version in-sync with the scikit-rf repository,  add a `remote` branch, call it `upstream`. From this branch you can `fetch`  and `merge` the main repo's changes into your local repo.
+To keep your local version synchronized with the scikit-rf repository,  [add a `remote` branch (call it `upstream`)](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork). From this branch you can [`fetch` and `merge` the main repo's changes into your local repo](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork).
 
 ```
 git remote add upstream https://github.com/scikit-rf/scikit-rf.git
@@ -63,23 +68,23 @@ nosetests tests/test_network.py
 
 ## Documentation
 ### Examples 
-Usage examples of skrf are welcomed, especially when adding new features. Currently, we are using jupyter notebooks to write the examples, which  live in `scikit-rf/docs/source/examples/`. The requirements to build the docs are kept in `scikit-rf/readthedocs-environment.yml`. At a minimum you will need to clear the notebook outputs using the "Clear All Output" command in the notebook (or install [nbstripout](
-https://pypi.python.org/pypi/nbstripout)) so that the output is not tracked in git (or the repo would grow infinitely). And to build the docs we use a sphinx extension called 
-[http://nbsphinx.readthedocs.io/](nbsphinx)
+Usage examples of skrf are welcomed, especially when adding new features. We are using [jupyter notebooks](https://jupyter.org/) to write the examples, which  live in `scikit-rf/docs/source/examples/`. The tutorials and examples are located in the directory `doc/source/tutorials` and `doc/source/examples`. These notebooks are then converted into webpage automatically after a new contribution with the sphinx extension called 
+[http://nbsphinx.readthedocs.io/](nbsphinx). The docs are automatically built and [served by readthedocs](https://scikit-rf.readthedocs.io/en/latest/) when a Pull Request is accepted. The python package requirements to build the docs are kept in `scikit-rf/requirements.txt`. 
 
+Important: Before pushing to your repo and making a pull request, at a minimum you will need to clear the notebook outputs using the "Clear All Output" command in the notebook (or install [nbstripout](
+https://pypi.python.org/pypi/nbstripout)) so that the output is not tracked in git (or the repo size would grow infinitely). 
 
 ### Reference (API)
 The documentation source can be found in `doc/source/`. 
 
 The reference documentation for the functions, classes, and submodules are documented in docstrings following the conventions put forth by [Numpy/Scipy](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt). The documentation as a whole is generated using sphinx, and  written using reStructed Text. 
 
-The tutorials and examples are made from Jupyter notebooks, located in the directory `doc/source/tutorials` and `doc/source/examples`. Before committing a notebook file, pay attention to remove the content of all output cells (from jupyter notebook menu: `Cells>All Ouputs>Clear`).
-
-Documentation is built by 
+### Building the documentation locally
+Before making a pull request concerning the documentation, it is a good idea to test locally if your changes lead to the desired html output (sometimes some problems can arise during the conversion to html). The documentation is built by:
 
 ```bash
 cd doc
 make html
 ```
 
-The built docs then reside in `doc/build/html`. The docs are automatically built and served by readthedocs when a Pull Request is accepted. 
+The built docs then reside in `doc/build/html`. 

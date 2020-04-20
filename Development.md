@@ -1,4 +1,4 @@
-NOTE: if the instructions on this page are too complicated for you, but you still would like to contribute,  email us on the [scikit-rf mailing list](https://groups.google.com/forum/#!forum/scikit-rf) or join us in the [scikit-rf Slack channel](https://join.slack.com/t/scikit-rf/shared_invite/zt-d82b62wg-0bdSJjZVhHBKf6687V80Jg).
+NOTE: if the instructions on this page are too complicated for you, but you still would like to contribute,  email us on the [scikit-rf mailing list](https://groups.google.com/forum/#!forum/scikit-rf) or join us in the [scikit-rf Slack channel](http://scikit-rf.slack.com/).
 
 ## Contributing Code
 

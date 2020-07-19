@@ -51,7 +51,7 @@ git merge upstream/master
 The structure of the testing generally follows the conventions of [numpy/scipy](https://github.com/numpy/numpy/blob/master/doc/TESTS.rst.txt). Test cases live in the module, or submodule, which they are testing, and are located in a directory called `tests`. So, the tests of the media module are located at `skrf/media/tests/`. 
 Tests can be run most easily with [nosetest](http://nose.readthedocs.org/en/latest/). 
 
-You probably *don't* want to run the tests for the virtual instruments `skrf.vi` with the rest of the tests,  so to prevent this install [nose-exclude](https://pypi.python.org/pypi/nose-exclude) 
+You probably *don't* want to run the tests for the virtual instruments `skrf.vi` with the rest of the tests, so to prevent this, first install [nose-exclude](https://pypi.python.org/pypi/nose-exclude) via pip (`pip install nose-exclude`) or conda. 
 
 To run all the tests (except the virtual instruments)
 ```bash

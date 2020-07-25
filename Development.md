@@ -7,7 +7,7 @@ NOTE: if the instructions on this page are too complicated for you, but you stil
 Basically, you will:
  1. [fork](https://help.github.com/articles/fork-a-repo) the scikit-rf repo, 
  2. make your modification. 
-    Tips: When making your modification locally, you may need to work into a dedicated development environment in order to not interfere with the scikit-rf package that you have [already installed](https://scikit-rf.readthedocs.io/en/latest/tutorials/Installation.html). You can use for example [anaconda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).  
+    Tips: When making your modification locally, you may need to work into a dedicated development environment in order to not interfere with the scikit-rf package that you have [already installed](https://scikit-rf.readthedocs.io/en/latest/tutorials/Installation.html). You can use for example [anaconda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html). In order for the anaconda environment to find your local scikit-rf repo, use the convenient [conda-develop](https://docs.conda.io/projects/conda-build/en/latest/resources/commands/conda-develop.html) command. 
  3. then send a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) for your additions to be merged into the main scikit-rf repository.
 
 The basic git command line workflow is:

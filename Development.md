@@ -77,7 +77,7 @@ https://pypi.python.org/pypi/nbstripout)) so that the output is not tracked in g
 ### Reference (API)
 The documentation source can be found in `doc/source/`. 
 
-The reference documentation for the functions, classes, and submodules are documented in docstrings following the conventions put forth by [Numpy/Scipy](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt). The documentation as a whole is generated using sphinx, and  written using reStructed Text. 
+The reference documentation for the functions, classes, and submodules are documented in docstrings following the conventions put forth by [Numpy/Scipy](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard). The documentation as a whole is generated using sphinx, and  written using reStructed Text. 
 
 ### Building the documentation locally
 Before making a pull request concerning the documentation, it is a good idea to test locally if your changes lead to the desired html output (sometimes some problems can arise during the conversion to html). The documentation is built by:

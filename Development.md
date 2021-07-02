@@ -68,8 +68,8 @@ nosetests tests/test_network.py
 
 ## Documentation
 ### Examples 
-Usage examples of skrf are welcomed, especially when adding new features. We are using [jupyter notebooks](https://jupyter.org/) to write the examples, which  live in `scikit-rf/docs/source/examples/`. The tutorials and examples are located in the directory `doc/source/tutorials` and `doc/source/examples`. These notebooks are then converted into webpage automatically after a new contribution with the sphinx extension called 
-[http://nbsphinx.readthedocs.io/](nbsphinx). The docs are automatically built and [served by readthedocs](https://scikit-rf.readthedocs.io/en/latest/) when a Pull Request is accepted. The python package requirements to build the docs are kept in `scikit-rf/requirements.txt`. 
+Usage examples of skrf are welcomed, especially when adding new features. We are using [jupyter notebooks](https://jupyter.org/) to write the examples, which  live in `scikit-rf/docs/source/examples/`. The tutorials and examples are located in the directory `doc/source/tutorials` and `doc/source/examples`. These notebooks are then converted into webpages with the sphinx extension called 
+[nbsphinx](http://nbsphinx.readthedocs.io/). The docs are automatically built and [served by readthedocs](https://scikit-rf.readthedocs.io/en/latest/) when a Pull Request is accepted. The python package requirements to build the docs are kept in `scikit-rf/requirements.txt`. 
 
 Important: Before pushing to your repo and making a pull request, at a minimum you will need to clear the notebook outputs using the "Clear All Output" command in the notebook (or install [nbstripout](
 https://pypi.python.org/pypi/nbstripout)) so that the output is not tracked in git (or the repo size would grow infinitely). 

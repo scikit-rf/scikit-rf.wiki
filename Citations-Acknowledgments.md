@@ -19,6 +19,7 @@ This list has been extracted from a [["scikit-rf" research on Google Scholar|htt
 
 * Anderson, J., 2019. SNaP SnP Utilities. https://doi.org/10/gg6xw5
 * Anderson, J. and Weinstein, D., PyMeasRF: Automating RF Device Measurements Using Python, Proceedings of the Python in Science Conferences, 2019, https://doi.org/10.25080/Majora-7ddc1dd1-014
+* Anderson, J., He, Y., Bahr, B., Weinstein, D., 2021. X-Band Fin Resonant Body Transistors in 14nm CMOS Technology. arXiv:2107.00608 [physics].
 * Arsenovic, A., 2020. A Method to Remove the Effects of LO Drift from Vector Network Analyzer Measurements, in: 2020 94th ARFTG Microwave Measurement Symposium (ARFTG). Presented at the 2020 94th ARFTG Microwave Measurement Symposium (ARFTG), pp. 1–5. https://doi.org/10/gg6xw9
 * Arsenovic, A., Chen, L., Bauwens, M.F., Li, H., Barker, N.S., Weikle, R.M., 2013. An Experimental Technique for Calibration Uncertainty Analysis. IEEE Transactions on Microwave Theory and Techniques 61, 263–269. https://doi.org/10/f4mgfq
 * Arsenovic, A., Weikle, R.M., Hesler, J., 2014. Two port calibration insensitive to flange misalignment, in: 84th ARFTG Microwave Measurement Conference. Presented at the 2014 84th ARFTG Microwave Measurement Conference, IEEE, Boulder, CO, USA, pp. 1–7. https://doi.org/10/gg6xxt
